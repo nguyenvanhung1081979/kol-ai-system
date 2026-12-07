@@ -196,22 +196,22 @@ export const products: Product[] = [
     name: "Combo Video Creator",
     tagline:
       "Trọn bộ 3 Skill dựng video AI: edit video tự động, giữ đồng nhất nhân vật và hiệu ứng âm thanh — mua combo tiết kiệm hơn 28% so với mua lẻ.",
-    price: "499.000",
+    price: "249.500",
     priceSuffix: "đ / trọn đời",
-    amount: 499000,
-    comboOriginalPrice: "697.000",
+    amount: 249500,
+    comboOriginalPrice: "348.500",
     comboAudience: "Dành cho TikToker / Reels Creator",
     blobPathname: "combo-video-creator.zip",
     longDescription:
-      "Đóng gói sẵn 3 công cụ cần thiết nhất để sản xuất video AI hàng loạt: Skill Edit Video Tự Động (dựng video talking-head, chèn slide minh hoạ tự động), Tạo Video AI đồng nhất nhân vật (giữ nguyên khuôn mặt/trang phục xuyên suốt video) và Skill 113 hiệu ứng âm thanh (kho SFX sẵn dùng). Mua lẻ 3 sản phẩm này tốn 697.000đ, mua combo chỉ 499.000đ — tiết kiệm 198.000đ.",
+      "Đóng gói sẵn 3 công cụ cần thiết nhất để sản xuất video AI hàng loạt: Skill Edit Video Tự Động (dựng video talking-head, chèn slide minh hoạ tự động), Tạo Video AI đồng nhất nhân vật (giữ nguyên khuôn mặt/trang phục xuyên suốt video) và Skill 113 hiệu ứng âm thanh (kho SFX sẵn dùng). Mua lẻ 3 sản phẩm này tốn 348.500đ, mua combo chỉ 249.500đ — tiết kiệm 99.000đ.",
     features: [
-      "Skill Edit Video Tự Động — trị giá 499.000đ khi mua lẻ",
-      "Tạo Video AI đồng nhất nhân vật — trị giá 99.000đ khi mua lẻ",
-      "Skill 113 hiệu ứng âm thanh — trị giá 99.000đ khi mua lẻ",
-      "Tổng giá trị mua lẻ 697.000đ, mua combo chỉ 499.000đ",
+      "Skill Edit Video Tự Động — trị giá 249.500đ khi mua lẻ",
+      "Tạo Video AI đồng nhất nhân vật — trị giá 49.500đ khi mua lẻ",
+      "Skill 113 hiệu ứng âm thanh — trị giá 49.500đ khi mua lẻ",
+      "Tổng giá trị mua lẻ 348.500đ, mua combo chỉ 249.500đ",
     ],
     benefits: [
-      "Tiết kiệm 198.000đ so với mua từng sản phẩm riêng lẻ",
+      "Tiết kiệm 99.000đ so với mua từng sản phẩm riêng lẻ",
       "Đủ bộ công cụ để đi từ video thô đến video hoàn chỉnh có âm thanh",
       "Nhận cả 3 sản phẩm ngay trong 1 file duy nhất sau khi thanh toán",
       "Một lần mua, dùng trọn đời cho cả 3 công cụ",
@@ -224,22 +224,22 @@ export const products: Product[] = [
     name: "Combo Toàn Năng Bán Hàng",
     tagline:
       "3 Skill dựng ảnh & video bán hàng cho Facebook Ads, Shopee, TikTok Shop — mua combo tiết kiệm 30% so với mua lẻ.",
-    price: "349.000",
+    price: "174.500",
     priceSuffix: "đ / trọn đời",
-    amount: 349000,
-    comboOriginalPrice: "499.000",
+    amount: 174500,
+    comboOriginalPrice: "249.500",
     comboAudience: "Dành cho chủ shop & bán hàng",
     blobPathname: "combo-toan-nang-ban-hang.zip",
     longDescription:
-      "Đóng gói sẵn 3 công cụ tối ưu cho chủ shop và người bán hàng: Skill tạo ảnh và poster bán hàng (tạo ảnh/poster bằng câu lệnh tiếng Việt), Flow tạo Videos AI hàng loạt (render nhiều video ngắn cùng lúc) và Skill tạo ảnh đẹp đăng Facebook (chèn tiêu đề + badge thương hiệu). Mua lẻ 3 sản phẩm này tốn 499.000đ, mua combo chỉ 349.000đ — tiết kiệm 150.000đ.",
+      "Đóng gói sẵn 3 công cụ tối ưu cho chủ shop và người bán hàng: Skill tạo ảnh và poster bán hàng (tạo ảnh/poster bằng câu lệnh tiếng Việt), Flow tạo Videos AI hàng loạt (render nhiều video ngắn cùng lúc) và Skill tạo ảnh đẹp đăng Facebook (chèn tiêu đề + badge thương hiệu). Mua lẻ 3 sản phẩm này tốn 249.500đ, mua combo chỉ 174.500đ — tiết kiệm 75.000đ.",
     features: [
-      "Skill tạo ảnh và poster bán hàng — trị giá 200.000đ khi mua lẻ",
-      "Flow tạo Videos AI hàng loạt — trị giá 200.000đ khi mua lẻ",
-      "Skill tạo ảnh đẹp đăng Facebook — trị giá 99.000đ khi mua lẻ",
-      "Tổng giá trị mua lẻ 499.000đ, mua combo chỉ 349.000đ",
+      "Skill tạo ảnh và poster bán hàng — trị giá 100.000đ khi mua lẻ",
+      "Flow tạo Videos AI hàng loạt — trị giá 100.000đ khi mua lẻ",
+      "Skill tạo ảnh đẹp đăng Facebook — trị giá 49.500đ khi mua lẻ",
+      "Tổng giá trị mua lẻ 249.500đ, mua combo chỉ 174.500đ",
     ],
     benefits: [
-      "Tiết kiệm 150.000đ so với mua từng sản phẩm riêng lẻ",
+      "Tiết kiệm 75.000đ so với mua từng sản phẩm riêng lẻ",
       "Đủ bộ công cụ sản xuất ảnh/video quảng cáo cho Facebook Ads, Shopee, TikTok Shop",
       "Nhận cả 3 sản phẩm ngay trong 1 file duy nhất sau khi thanh toán",
       "Một lần mua, dùng trọn đời cho cả 3 công cụ",
@@ -252,22 +252,22 @@ export const products: Product[] = [
     name: "Combo VIP All-Access",
     tagline:
       "Trọn bộ 8 Skill AI đang bán + Kho AI Kinh Doanh VIP — mua combo tiết kiệm hơn 59% so với mua lẻ từng sản phẩm.",
-    price: "1.499.000",
+    price: "749.500",
     priceSuffix: "đ / trọn đời",
-    amount: 1499000,
-    comboOriginalPrice: "3.693.000",
+    amount: 749500,
+    comboOriginalPrice: "1.846.500",
     comboAudience: "Mở khoá toàn bộ hệ thống",
     blobPathname: "combo-vip-all-access.zip",
     longDescription:
-      "Mở khoá toàn bộ 9 sản phẩm AI đang bán trên trang (trừ Tạo Landing Page Bán Hàng Từ A-Z — sản phẩm dạng dịch vụ riêng, không thuộc combo này): 8 Skill dạng file (ảnh, video, âm thanh, content) và Kho AI Kinh Doanh VIP (70+ App AI Studio, mở khoá xem trên trang qua link riêng). Mua lẻ toàn bộ tốn 3.693.000đ, mua combo chỉ 1.499.000đ — tiết kiệm 2.194.000đ.",
+      "Mở khoá toàn bộ 9 sản phẩm AI đang bán trên trang (trừ Tạo Landing Page Bán Hàng Từ A-Z — sản phẩm dạng dịch vụ riêng, không thuộc combo này): 8 Skill dạng file (ảnh, video, âm thanh, content) và Kho AI Kinh Doanh VIP (70+ App AI Studio, mở khoá xem trên trang qua link riêng). Mua lẻ toàn bộ tốn 1.846.500đ, mua combo chỉ 749.500đ — tiết kiệm 1.097.000đ.",
     features: [
-      "8 Skill AI dạng file: ảnh, video, âm thanh, content — tổng trị giá 3.194.000đ khi mua lẻ",
-      "Kho AI Kinh Doanh VIP (70+ App AI Studio) — trị giá 499.000đ khi mua lẻ",
-      "Tổng giá trị mua lẻ 3.693.000đ, mua combo chỉ 1.499.000đ",
+      "8 Skill AI dạng file: ảnh, video, âm thanh, content — tổng trị giá 1.597.000đ khi mua lẻ",
+      "Kho AI Kinh Doanh VIP (70+ App AI Studio) — trị giá 249.500đ khi mua lẻ",
+      "Tổng giá trị mua lẻ 1.846.500đ, mua combo chỉ 749.500đ",
       "Nhận file tổng hợp + link riêng truy cập Kho AI Kinh Doanh VIP",
     ],
     benefits: [
-      "Tiết kiệm 2.194.000đ so với mua từng sản phẩm riêng lẻ",
+      "Tiết kiệm 1.097.000đ so với mua từng sản phẩm riêng lẻ",
       "Sở hữu toàn bộ công cụ AI ảnh/video/âm thanh/content đang bán trên trang",
       "Phù hợp người muốn dùng đủ bộ công cụ thay vì mua lẻ dần từng cái",
       "Một lần mua, dùng trọn đời cho toàn bộ 9 sản phẩm",
@@ -280,9 +280,9 @@ export const products: Product[] = [
     name: "Skill tạo ảnh đẹp đăng Facebook",
     tagline:
       "Tự động chèn tiêu đề + badge thương hiệu lên ảnh chuẩn phong cách mạng xã hội — không cần biết thiết kế.",
-    price: "99.000",
+    price: "49.500",
     priceSuffix: "đ / trọn đời",
-    amount: 99000,
+    amount: 49500,
     blobPathname: "skill-tu-dong-lam-hinh-anh-va-dang-bai-fb.zip",
     longDescription:
       "Skill AI tích hợp vào Claude Code, tự động biến ảnh gốc thành ảnh đăng mạng xã hội chuyên nghiệp: chèn tiêu đề nổi bật, tô sáng từ khoá quan trọng và gắn badge thương hiệu riêng của bạn — chỉ cần gửi ảnh và nội dung, nhận về file ảnh hoàn chỉnh chuẩn kích thước Facebook/Instagram.",
@@ -307,9 +307,9 @@ export const products: Product[] = [
     name: "Skill Edit Video Tự Động",
     tagline:
       "Tự động dựng video talking-head chuyên nghiệp: transcribe, chèn slide minh hoạ đúng lúc, ghép hoàn chỉnh.",
-    price: "499.000",
+    price: "249.500",
     priceSuffix: "đ / trọn đời",
-    amount: 499000,
+    amount: 249500,
     blobPathname: "Sara-Edit-Video-Skill-v4 - CHATGPT.zip",
     longDescription:
       "Skill AI tích hợp vào Claude Code, nhận video bạn quay (nói chuyện trước camera) và tự động transcribe, phân tích nội dung để chèn slide minh hoạ (so sánh, số liệu, tóm tắt...) đúng thời điểm, dựng bố cục webcam + slide chuyên nghiệp và xuất ra video hoàn chỉnh — không cần dựng thủ công.",
@@ -334,9 +334,9 @@ export const products: Product[] = [
     name: "AI Edit Video Hàng Loạt",
     tagline:
       "Bộ Skill AI 3-trong-1 tự động dựng video từ nguồn thô trên Google Drive — phụ đề, hiệu ứng âm thanh, nhận diện thương hiệu, xuất thành phẩm hàng loạt, không cần dựng thủ công.",
-    price: "999.000",
+    price: "499.500",
     priceSuffix: "đ / trọn đời",
-    amount: 999000,
+    amount: 499500,
     blobPathname: "Sara-Video-Workflow-Handover.zip",
     longDescription:
       "Đóng gói toàn bộ quy trình dựng video thành một quy trình tự động, chỉ cần một câu lệnh: lấy video nguồn từ Google Drive, tạo transcript có timestamp thực, làm phụ đề tiếng Việt theo lời nói, xác định đoạn nội dung quan trọng để chèn chữ động và hình minh hoạ đúng thời điểm, chọn hiệu ứng âm thanh phù hợp từ kho 113 SFX theo ngữ nghĩa, cân bằng giọng nói — nhạc nền — hiệu ứng, gắn nhận diện thương hiệu, dựng thumbnail dọc, render MP4 và tự động đưa thành phẩm vào thư mục trên Google Drive.",
@@ -361,9 +361,9 @@ export const products: Product[] = [
     name: "Tạo Video AI đồng nhất nhân vật",
     tagline:
       "Canvas dựng sẵn trên nền tảng Flow (Google Labs) — tạo video AI nhanh hơn mà không cần dựng từ đầu.",
-    price: "99.000",
+    price: "49.500",
     priceSuffix: "đ / trọn đời",
-    amount: 99000,
+    amount: 49500,
     blobPathname: "omni-flow-canvas.zip",
     longDescription:
       "Bản canvas đã được cấu hình sẵn trên nền tảng Flow của Google Labs — công cụ tạo video AI bằng giao diện kéo-thả trực quan. Thay vì mất thời gian dựng canvas từ con số 0, bạn nhận bản canvas đã tối ưu sẵn, chỉ cần thay nội dung/ý tưởng của mình vào và tạo video ngay.",
@@ -388,9 +388,9 @@ export const products: Product[] = [
     name: "Flow tạo Videos AI hàng loạt",
     tagline:
       "Canvas dựng sẵn trên nền tảng Flow (Google Labs) — tạo hàng loạt video AI cùng lúc, không cần dựng từng video riêng lẻ.",
-    price: "200.000",
+    price: "100.000",
     priceSuffix: "đ / trọn đời",
-    amount: 200000,
+    amount: 100000,
     blobPathname: "flow-tao-video-hang-loat.zip",
     longDescription:
       "Bản canvas đã được cấu hình sẵn trên nền tảng Flow của Google Labs, tối ưu riêng cho việc tạo nhiều video AI cùng lúc theo hàng loạt thay vì dựng từng video một. Thay vì mất thời gian dựng quy trình từ đầu, bạn nhận bản canvas đã tối ưu sẵn, chỉ cần thay nội dung/ý tưởng của mình vào và tạo video hàng loạt ngay.",
@@ -415,9 +415,9 @@ export const products: Product[] = [
     name: "Skill tạo ảnh và poster bán hàng",
     tagline:
       "Bộ Skill AI 5-trong-1 tạo ảnh, poster và video giới thiệu sản phẩm — chỉ cần gửi ảnh và yêu cầu bằng tiếng Việt, không cần biết thiết kế.",
-    price: "200.000",
+    price: "100.000",
     priceSuffix: "đ / trọn đời",
-    amount: 200000,
+    amount: 100000,
     blobPathname: "sara-model-studio.zip",
     longDescription:
       "Bộ Skill AI 5 trong 1 dành cho người bán hàng, xây thương hiệu cá nhân và làm nội dung — cài trực tiếp vào ChatGPT, chỉ cần gửi ảnh và yêu cầu bằng tiếng Việt. Từ hoán đổi người mẫu Sara vào ảnh sản phẩm, tạo nhiều góc ảnh, dựng storyboard/video giới thiệu, đến thiết kế poster và banner bán hàng — tất cả trong một bộ công cụ duy nhất, kèm tài liệu hướng dẫn và bộ câu lệnh mẫu cho người mới.",
@@ -443,9 +443,9 @@ export const products: Product[] = [
     name: "Skill 113 hiệu ứng âm thanh",
     tagline:
       "Kho 113 file hiệu ứng âm thanh tuyển chọn sẵn — dùng ngay cho video, content mạng xã hội, không cần tự đi tìm.",
-    price: "99.000",
+    price: "49.500",
     priceSuffix: "đ / trọn đời",
-    amount: 99000,
+    amount: 49500,
     blobPathname: "Kho-Am-Thanh-113-file.zip",
     longDescription:
       "Bộ sưu tập 113 file hiệu ứng âm thanh (sound effect) được tuyển chọn sẵn, sẵn sàng dùng ngay cho video ngắn, nội dung mạng xã hội và các sản phẩm truyền thông khác — thay vì mất thời gian tự tìm kiếm, tải lẻ tẻ từ nhiều nguồn khác nhau.",
@@ -468,9 +468,9 @@ export const products: Product[] = [
     name: "Tạo Landing Page Bán Hàng Từ A-Z",
     tagline:
       "Bộ Skill AI dựng landing page bán hàng hoàn chỉnh cùng Claude Code — có thanh toán chuyển khoản tự động xác nhận, giao sản phẩm số tự động, deploy lên Vercel — đúc kết từ hệ thống đã vận hành và test bằng giao dịch thật.",
-    price: "3.000.000",
+    price: "1.500.000",
     priceSuffix: "đ / trọn đời",
-    amount: 3000000,
+    amount: 1500000,
     blobPathname: "skill-tao-landing-page-ban-hang.zip",
     longDescription:
       "Bộ skill Claude Code hướng dẫn từng bước, kèm template code sẵn, để dựng một landing page bán hàng nhiều gói cho sản phẩm/dịch vụ của riêng bạn: từ thu thập yêu cầu, thiết kế giao diện, đến hệ thống thanh toán chuyển khoản tự động xác nhận qua webhook ngân hàng (SePay/Casso/PayOS), giao sản phẩm số tự động theo từng gói, báo đơn hàng qua Telegram, và deploy lên Vercel — đúc kết từ chính hệ thống website này, đã triển khai và kiểm thử bằng giao dịch thật. Kèm tài liệu hướng dẫn sử dụng riêng cho người không biết code — chỉ cần ra lệnh và trả lời câu hỏi khi được hỏi.",
@@ -495,9 +495,9 @@ export const products: Product[] = [
     name: "Skill ChatGPT Content Tự Động 5-Trong-1",
     tagline:
       "Bộ Skill ChatGPT dạy AI làm việc theo đúng quy trình kênh của bạn một lần — từ nghiên cứu ý tưởng, viết bài, tạo ảnh, dựng video ngắn đến tự động lên lịch đăng Facebook.",
-    price: "999.000",
+    price: "499.500",
     priceSuffix: "đ / trọn đời",
-    amount: 999000,
+    amount: 499500,
     blobPathname: "facebook-content-autopilot.zip",
     longDescription:
       "5 Skill ChatGPT được thiết lập sẵn theo đúng quy trình sản xuất nội dung của bạn: nghiên cứu ý tưởng content bám sát tệp khách hàng, viết bài giữ đúng văn phong kênh, tạo ảnh nhận diện thương hiệu đúng chuẩn màu sắc/bố cục, chuyển bài viết thành kịch bản video ngắn kèm phụ đề, và tự động rà lỗi, chuẩn hoá CTA rồi lên lịch đăng thẳng lên Facebook. Thiết lập một lần, từ đó chỉ cần đưa đúng chủ đề vào là AI tự chạy theo đúng quy trình đã định sẵn, không cần giải thích lại từ đầu.",
@@ -522,9 +522,9 @@ export const products: Product[] = [
     name: "Kho AI Kinh Doanh VIP",
     tagline:
       "70+ App AI Studio tạo ảnh/video chuyên sâu + kho prompt bán hàng — mở khoá xem ngay trên trang, không cần chờ.",
-    price: "499.000",
+    price: "249.500",
     priceSuffix: "đ / trọn đời",
-    amount: 499000,
+    amount: 249500,
     blobPathname: "",
     contentUnlock: true,
     longDescription:
